@@ -31,4 +31,16 @@ def tokenize(src: str) -> list[Token]:
     tokens = []
     i, line = 0, 1
     # TODO: your lexer here
+    while i < len(src):
+        c = src[i]
+
+        if c ==" ":
+            i=i+1
+        elif c =="\n":
+            line=line+1
+            
+
+
+
+
     raise MiniCError(line, "lexer not written yet")
