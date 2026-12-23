@@ -1,0 +1,5 @@
+(program
+  (func void f (params)
+    (block
+      (print (== (== a b) c))
+      (print (< (< a b) c)))))

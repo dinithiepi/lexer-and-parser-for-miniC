@@ -1,0 +1,7 @@
+1 INT int
+1 ID a
+1 SEMI ;
+5 INT int
+5 ID b
+5 SEMI ;
+6 EOF

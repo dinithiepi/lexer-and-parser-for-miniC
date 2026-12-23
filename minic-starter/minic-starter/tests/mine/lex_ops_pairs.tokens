@@ -1,0 +1,9 @@
+1 LT <
+1 LE <=
+1 GT >
+1 GE >=
+1 ASSIGN =
+1 EQ ==
+1 NOT !
+1 NE !=
+2 EOF

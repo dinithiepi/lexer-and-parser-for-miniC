@@ -1,0 +1,5 @@
+(program
+  (func void f (params)
+    (block
+      (var int x)
+      (var bool b true))))

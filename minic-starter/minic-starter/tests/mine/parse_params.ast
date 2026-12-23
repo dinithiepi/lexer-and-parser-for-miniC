@@ -1,0 +1,10 @@
+(program
+  (func int a (params)
+    (block
+      (return 1)))
+  (func int b (params (param int x))
+    (block
+      (return x)))
+  (func int c (params (param int x) (param bool y) (param int z))
+    (block
+      (return x))))

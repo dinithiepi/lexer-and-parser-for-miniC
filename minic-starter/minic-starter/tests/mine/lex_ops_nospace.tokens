@@ -1,0 +1,10 @@
+1 ID a
+1 LE <=
+1 ID b
+1 EQ ==
+1 ID c
+1 NE !=
+1 ID d
+1 GE >=
+1 ID e
+2 EOF

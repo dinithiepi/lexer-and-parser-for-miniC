@@ -1,0 +1,4 @@
+(program
+  (func void f (params)
+    (block
+      (print (* (+ 1 2) 3)))))

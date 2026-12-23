@@ -1,0 +1,5 @@
+(program
+  (func void f (params)
+    (block
+      (while (> n 0)
+        (expr (= n (- n 1)))))))

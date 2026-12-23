@@ -1,0 +1,6 @@
+(program
+  (func void f (params)
+    (block
+      (block
+        (block)
+        (block)))))
