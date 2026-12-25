@@ -30,7 +30,8 @@ def tokenize(src: str) -> list[Token]:
     """
     tokens = []
     i, line = 0, 1
-    # TODO: your lexer here
+    # TODO: 
+
     while i < len(src):
         c = src[i]
       
@@ -164,6 +165,8 @@ def tokenize(src: str) -> list[Token]:
             else:                                
                 tokens.append(Token("SLASH", "/", line))
                 i += 1
+
+
 
         else :
             raise MiniCError(line, "unexpected character ")
